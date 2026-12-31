@@ -1,0 +1,1087 @@
+{
+ "entraine_le": "2026-12-30T21:53",
+ "algorithme": "Extra Trees",
+ "hyperparametres": {
+  "n_estimators": 200,
+  "min_samples_leaf": 35,
+  "max_features": 1.0,
+  "max_depth": 14,
+  "bootstrap": true
+ },
+ "scikit_learn": "1.10.0",
+ "donnees": {
+  "lignes": 31820,
+  "pays": 112,
+  "empreinte": "d78bffe9a886"
+ },
+ "mesures_test": {
+  "rmse": 1.956,
+  "mae": 1.333,
+  "r2": 0.498,
+  "r2_rendements_reels": 0.45,
+  "manque_a_gagner_pct": 4.464,
+  "bonne_culture_pct": 80.2,
+  "gain_sur_reference_pct": 25.437,
+  "couverture_pct": 68.477
+ },
+ "annee_de_reference": 2013,
+ "domaine": {
+  "pluie_mm": [
+   151.0,
+   3240.0
+  ],
+  "temperature_c": [
+   1.3,
+   30.3
+  ],
+  "pesticides_kg_ha": [
+   0.0,
+   26.9
+  ]
+ },
+ "cultures": {
+  "Maize": {
+   "nom": "Maïs",
+   "prix_usd_t": 302.0,
+   "fourchette": [
+    0.418,
+    1.687
+   ]
+  },
+  "Rice": {
+   "nom": "Riz",
+   "prix_usd_t": 440.0,
+   "fourchette": [
+    0.524,
+    1.494
+   ]
+  },
+  "Soybean": {
+   "nom": "Soja",
+   "prix_usd_t": 530.0,
+   "fourchette": [
+    0.544,
+    1.54
+   ]
+  },
+  "Wheat": {
+   "nom": "Blé",
+   "prix_usd_t": 279.0,
+   "fourchette": [
+    0.358,
+    1.654
+   ]
+  }
+ },
+ "pays": {
+  "Afrique du Sud": {
+   "pluie_mm": 495.0,
+   "temperature_c": 18.59,
+   "pesticides_kg_ha": 2.16,
+   "cultures": [
+    "Maize",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Albanie": {
+   "pluie_mm": 1485.0,
+   "temperature_c": 16.57,
+   "pesticides_kg_ha": 1.46,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Allemagne": {
+   "pluie_mm": 700.0,
+   "temperature_c": 8.48,
+   "pesticides_kg_ha": 3.68,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Angola": {
+   "pluie_mm": 1010.0,
+   "temperature_c": 24.22,
+   "pesticides_kg_ha": 0.01,
+   "cultures": [
+    "Maize"
+   ]
+  },
+  "Argentine": {
+   "pluie_mm": 591.0,
+   "temperature_c": 17.98,
+   "pesticides_kg_ha": 3.38,
+   "cultures": [
+    "Maize",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Arménie": {
+   "pluie_mm": 562.0,
+   "temperature_c": 9.76,
+   "pesticides_kg_ha": 0.55,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Australie": {
+   "pluie_mm": 534.0,
+   "temperature_c": 16.74,
+   "pesticides_kg_ha": 1.48,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Autriche": {
+   "pluie_mm": 1110.0,
+   "temperature_c": 9.3,
+   "pesticides_kg_ha": 2.37,
+   "cultures": [
+    "Maize",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Azerbaïdjan": {
+   "pluie_mm": 447.0,
+   "temperature_c": 12.56,
+   "pesticides_kg_ha": 0.23,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Bahamas": {
+   "pluie_mm": 1292.0,
+   "temperature_c": 25.52,
+   "pesticides_kg_ha": 24.38,
+   "cultures": [
+    "Maize"
+   ]
+  },
+  "Bangladesh": {
+   "pluie_mm": 2666.0,
+   "temperature_c": 26.11,
+   "pesticides_kg_ha": 1.7,
+   "cultures": [
+    "Rice"
+   ]
+  },
+  "Belgique": {
+   "pluie_mm": 847.0,
+   "temperature_c": 11.02,
+   "pesticides_kg_ha": 7.09,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Biélorussie": {
+   "pluie_mm": 618.0,
+   "temperature_c": 6.8,
+   "pesticides_kg_ha": 1.59,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Bolivie": {
+   "pluie_mm": 1146.0,
+   "temperature_c": 9.31,
+   "pesticides_kg_ha": 4.99,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Botswana": {
+   "pluie_mm": 416.0,
+   "temperature_c": 19.51,
+   "pesticides_kg_ha": 0.06,
+   "cultures": [
+    "Maize"
+   ]
+  },
+  "Brésil": {
+   "pluie_mm": 1761.0,
+   "temperature_c": 23.51,
+   "pesticides_kg_ha": 5.68,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Bulgarie": {
+   "pluie_mm": 608.0,
+   "temperature_c": 9.59,
+   "pesticides_kg_ha": 0.38,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Burkina Faso": {
+   "pluie_mm": 748.0,
+   "temperature_c": 28.89,
+   "pesticides_kg_ha": 0.12,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Burundi": {
+   "pluie_mm": 1274.0,
+   "temperature_c": 21.38,
+   "pesticides_kg_ha": 0.28,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Wheat"
+   ]
+  },
+  "Cameroun": {
+   "pluie_mm": 1604.0,
+   "temperature_c": 25.27,
+   "pesticides_kg_ha": 0.18,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Canada": {
+   "pluie_mm": 537.0,
+   "temperature_c": 7.91,
+   "pesticides_kg_ha": 1.92,
+   "cultures": [
+    "Maize",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Chili": {
+   "pluie_mm": 1522.0,
+   "temperature_c": 9.89,
+   "pesticides_kg_ha": 5.14,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Wheat"
+   ]
+  },
+  "Chine": {
+   "pluie_mm": 645.0,
+   "temperature_c": 12.74,
+   "pesticides_kg_ha": 13.51,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Colombie": {
+   "pluie_mm": 3240.0,
+   "temperature_c": 24.94,
+   "pesticides_kg_ha": 15.24,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Congo": {
+   "pluie_mm": 1646.0,
+   "temperature_c": 24.28,
+   "pesticides_kg_ha": 0.0,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Corée du Sud": {
+   "pluie_mm": 1274.0,
+   "temperature_c": 11.19,
+   "pesticides_kg_ha": 10.76,
+   "cultures": [
+    "Rice",
+    "Soybean"
+   ]
+  },
+  "Croatie": {
+   "pluie_mm": 1113.0,
+   "temperature_c": 10.95,
+   "pesticides_kg_ha": 1.79,
+   "cultures": [
+    "Maize",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Côte d'Ivoire": {
+   "pluie_mm": 1348.0,
+   "temperature_c": 26.66,
+   "pesticides_kg_ha": 0.01,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Danemark": {
+   "pluie_mm": 703.0,
+   "temperature_c": 8.84,
+   "pesticides_kg_ha": 1.92,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Espagne": {
+   "pluie_mm": 636.0,
+   "temperature_c": 16.0,
+   "pesticides_kg_ha": 3.03,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Estonie": {
+   "pluie_mm": 626.0,
+   "temperature_c": 6.14,
+   "pesticides_kg_ha": 0.83,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Finlande": {
+   "pluie_mm": 536.0,
+   "temperature_c": 5.6,
+   "pesticides_kg_ha": 0.7,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "France": {
+   "pluie_mm": 867.0,
+   "temperature_c": 11.62,
+   "pesticides_kg_ha": 3.3,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Ghana": {
+   "pluie_mm": 1187.0,
+   "temperature_c": 27.05,
+   "pesticides_kg_ha": 0.06,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Soybean"
+   ]
+  },
+  "Grèce": {
+   "pluie_mm": 652.0,
+   "temperature_c": 18.36,
+   "pesticides_kg_ha": 2.2,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Guatemala": {
+   "pluie_mm": 1996.0,
+   "temperature_c": 19.86,
+   "pesticides_kg_ha": 7.4,
+   "cultures": [
+    "Maize"
+   ]
+  },
+  "Guinée": {
+   "pluie_mm": 1651.0,
+   "temperature_c": 27.44,
+   "pesticides_kg_ha": 0.17,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Guinée-Bissau": {
+   "pluie_mm": 1577.0,
+   "temperature_c": 27.85,
+   "pesticides_kg_ha": 0.15,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Guyana": {
+   "pluie_mm": 2387.0,
+   "temperature_c": 27.47,
+   "pesticides_kg_ha": 3.2,
+   "cultures": [
+    "Rice"
+   ]
+  },
+  "Haïti": {
+   "pluie_mm": 1440.0,
+   "temperature_c": 27.15,
+   "pesticides_kg_ha": 0.02,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Honduras": {
+   "pluie_mm": 1976.0,
+   "temperature_c": 24.54,
+   "pesticides_kg_ha": 4.46,
+   "cultures": [
+    "Maize"
+   ]
+  },
+  "Hongrie": {
+   "pluie_mm": 589.0,
+   "temperature_c": 11.03,
+   "pesticides_kg_ha": 1.78,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Inde": {
+   "pluie_mm": 1083.0,
+   "temperature_c": 26.01,
+   "pesticides_kg_ha": 0.3,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Indonésie": {
+   "pluie_mm": 2702.0,
+   "temperature_c": 26.92,
+   "pesticides_kg_ha": 0.04,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Irak": {
+   "pluie_mm": 216.0,
+   "temperature_c": 22.25,
+   "pesticides_kg_ha": 0.42,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Iran": {
+   "pluie_mm": 228.0,
+   "temperature_c": 15.2,
+   "pesticides_kg_ha": 0.17,
+   "cultures": [
+    "Rice",
+    "Wheat"
+   ]
+  },
+  "Irlande": {
+   "pluie_mm": 1118.0,
+   "temperature_c": 9.39,
+   "pesticides_kg_ha": 6.74,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Italie": {
+   "pluie_mm": 832.0,
+   "temperature_c": 10.79,
+   "pesticides_kg_ha": 6.82,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Jamaïque": {
+   "pluie_mm": 2051.0,
+   "temperature_c": 27.31,
+   "pesticides_kg_ha": 4.65,
+   "cultures": [
+    "Maize"
+   ]
+  },
+  "Japon": {
+   "pluie_mm": 1668.0,
+   "temperature_c": 15.06,
+   "pesticides_kg_ha": 11.67,
+   "cultures": [
+    "Rice",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Kazakhstan": {
+   "pluie_mm": 250.0,
+   "temperature_c": 4.5,
+   "pesticides_kg_ha": 0.32,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Kenya": {
+   "pluie_mm": 630.0,
+   "temperature_c": 16.86,
+   "pesticides_kg_ha": 0.25,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Laos": {
+   "pluie_mm": 1834.0,
+   "temperature_c": 24.91,
+   "pesticides_kg_ha": 0.04,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Lesotho": {
+   "pluie_mm": 788.0,
+   "temperature_c": 14.55,
+   "pesticides_kg_ha": 0.59,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Lettonie": {
+   "pluie_mm": 641.0,
+   "temperature_c": 6.5,
+   "pesticides_kg_ha": 1.04,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Liban": {
+   "pluie_mm": 661.0,
+   "temperature_c": 20.08,
+   "pesticides_kg_ha": 7.54,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Lituanie": {
+   "pluie_mm": 656.0,
+   "temperature_c": 6.74,
+   "pesticides_kg_ha": 1.04,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Macédoine du Nord": {
+   "pluie_mm": 619.0,
+   "temperature_c": 10.6,
+   "pesticides_kg_ha": 0.22,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Madagascar": {
+   "pluie_mm": 1513.0,
+   "temperature_c": 20.08,
+   "pesticides_kg_ha": 0.11,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Malaisie": {
+   "pluie_mm": 2875.0,
+   "temperature_c": 27.36,
+   "pesticides_kg_ha": 6.57,
+   "cultures": [
+    "Rice"
+   ]
+  },
+  "Malawi": {
+   "pluie_mm": 1181.0,
+   "temperature_c": 20.74,
+   "pesticides_kg_ha": 0.26,
+   "cultures": [
+    "Maize",
+    "Soybean"
+   ]
+  },
+  "Mali": {
+   "pluie_mm": 282.0,
+   "temperature_c": 27.66,
+   "pesticides_kg_ha": 0.0,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Maroc": {
+   "pluie_mm": 346.0,
+   "temperature_c": 18.44,
+   "pesticides_kg_ha": 1.48,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Maurice": {
+   "pluie_mm": 2041.0,
+   "temperature_c": 24.47,
+   "pesticides_kg_ha": 8.44,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Mexique": {
+   "pluie_mm": 758.0,
+   "temperature_c": 20.44,
+   "pesticides_kg_ha": 2.52,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Moldavie": {
+   "pluie_mm": 450.0,
+   "temperature_c": 10.13,
+   "pesticides_kg_ha": 1.13,
+   "cultures": [
+    "Maize",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Monténégro": {
+   "pluie_mm": 241.0,
+   "temperature_c": 11.37,
+   "pesticides_kg_ha": 2.44,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Mozambique": {
+   "pluie_mm": 1032.0,
+   "temperature_c": 21.84,
+   "pesticides_kg_ha": 0.1,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Namibie": {
+   "pluie_mm": 285.0,
+   "temperature_c": 19.79,
+   "pesticides_kg_ha": 0.07,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Nicaragua": {
+   "pluie_mm": 2280.0,
+   "temperature_c": 26.93,
+   "pesticides_kg_ha": 2.55,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Niger": {
+   "pluie_mm": 151.0,
+   "temperature_c": 29.91,
+   "pesticides_kg_ha": 0.0,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Wheat"
+   ]
+  },
+  "Norvège": {
+   "pluie_mm": 1414.0,
+   "temperature_c": 3.36,
+   "pesticides_kg_ha": 0.98,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Nouvelle-Zélande": {
+   "pluie_mm": 1732.0,
+   "temperature_c": 13.22,
+   "pesticides_kg_ha": 8.79,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Népal": {
+   "pluie_mm": 1500.0,
+   "temperature_c": 15.25,
+   "pesticides_kg_ha": 0.18,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Wheat"
+   ]
+  },
+  "Ouganda": {
+   "pluie_mm": 1180.0,
+   "temperature_c": 23.98,
+   "pesticides_kg_ha": 0.01,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Pakistan": {
+   "pluie_mm": 494.0,
+   "temperature_c": 24.68,
+   "pesticides_kg_ha": 0.03,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Wheat"
+   ]
+  },
+  "Papouasie-Nouvelle-Guinée": {
+   "pluie_mm": 3142.0,
+   "temperature_c": 25.22,
+   "pesticides_kg_ha": 0.1,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Pays-Bas": {
+   "pluie_mm": 778.0,
+   "temperature_c": 10.23,
+   "pesticides_kg_ha": 10.44,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Pologne": {
+   "pluie_mm": 600.0,
+   "temperature_c": 8.58,
+   "pesticides_kg_ha": 1.93,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Portugal": {
+   "pluie_mm": 854.0,
+   "temperature_c": 16.57,
+   "pesticides_kg_ha": 6.56,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Wheat"
+   ]
+  },
+  "Pérou": {
+   "pluie_mm": 1738.0,
+   "temperature_c": 17.31,
+   "pesticides_kg_ha": 3.3,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Wheat"
+   ]
+  },
+  "Roumanie": {
+   "pluie_mm": 637.0,
+   "temperature_c": 11.81,
+   "pesticides_kg_ha": 0.72,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Royaume-Uni": {
+   "pluie_mm": 1220.0,
+   "temperature_c": 9.55,
+   "pesticides_kg_ha": 2.77,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Russie": {
+   "pluie_mm": 460.0,
+   "temperature_c": 3.86,
+   "pesticides_kg_ha": 0.21,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Rwanda": {
+   "pluie_mm": 1212.0,
+   "temperature_c": 19.74,
+   "pesticides_kg_ha": 0.58,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Soybean"
+   ]
+  },
+  "République centrafricaine": {
+   "pluie_mm": 1342.0,
+   "temperature_c": 25.34,
+   "pesticides_kg_ha": 0.01,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "République dominicaine": {
+   "pluie_mm": 1410.0,
+   "temperature_c": 26.81,
+   "pesticides_kg_ha": 5.28,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Salvador": {
+   "pluie_mm": 1784.0,
+   "temperature_c": 25.99,
+   "pesticides_kg_ha": 4.51,
+   "cultures": [
+    "Maize"
+   ]
+  },
+  "Slovaquie": {
+   "pluie_mm": 824.0,
+   "temperature_c": 11.2,
+   "pesticides_kg_ha": 1.09,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Slovénie": {
+   "pluie_mm": 1162.0,
+   "temperature_c": 10.95,
+   "pesticides_kg_ha": 4.3,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Soudan": {
+   "pluie_mm": 1712.0,
+   "temperature_c": 28.25,
+   "pesticides_kg_ha": 0.13,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Sri Lanka": {
+   "pluie_mm": 1712.0,
+   "temperature_c": 26.77,
+   "pesticides_kg_ha": 0.51,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Suisse": {
+   "pluie_mm": 1537.0,
+   "temperature_c": 8.18,
+   "pesticides_kg_ha": 4.92,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Suriname": {
+   "pluie_mm": 2331.0,
+   "temperature_c": 27.44,
+   "pesticides_kg_ha": 11.38,
+   "cultures": [
+    "Rice"
+   ]
+  },
+  "Suède": {
+   "pluie_mm": 624.0,
+   "temperature_c": 7.51,
+   "pesticides_kg_ha": 0.67,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Syrie": {
+   "pluie_mm": 252.0,
+   "temperature_c": 19.53,
+   "pesticides_kg_ha": 0.17,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Sénégal": {
+   "pluie_mm": 686.0,
+   "temperature_c": 25.51,
+   "pesticides_kg_ha": 0.22,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Tadjikistan": {
+   "pluie_mm": 691.0,
+   "temperature_c": 8.18,
+   "pesticides_kg_ha": 0.3,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Tanzanie": {
+   "pluie_mm": 1071.0,
+   "temperature_c": 26.55,
+   "pesticides_kg_ha": 0.0,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Tchéquie": {
+   "pluie_mm": 677.0,
+   "temperature_c": 9.5,
+   "pesticides_kg_ha": 2.06,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Thaïlande": {
+   "pluie_mm": 1622.0,
+   "temperature_c": 28.08,
+   "pesticides_kg_ha": 2.52,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Tunisie": {
+   "pluie_mm": 207.0,
+   "temperature_c": 19.82,
+   "pesticides_kg_ha": 0.08,
+   "cultures": [
+    "Wheat"
+   ]
+  },
+  "Turquie": {
+   "pluie_mm": 593.0,
+   "temperature_c": 15.19,
+   "pesticides_kg_ha": 1.71,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "Ukraine": {
+   "pluie_mm": 565.0,
+   "temperature_c": 8.57,
+   "pesticides_kg_ha": 2.56,
+   "cultures": [
+    "Maize",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Uruguay": {
+   "pluie_mm": 1300.0,
+   "temperature_c": 17.2,
+   "pesticides_kg_ha": 8.71,
+   "cultures": [
+    "Maize",
+    "Rice",
+    "Soybean",
+    "Wheat"
+   ]
+  },
+  "Venezuela": {
+   "pluie_mm": 2044.0,
+   "temperature_c": 26.52,
+   "pesticides_kg_ha": 1.19,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Vietnam": {
+   "pluie_mm": 1821.0,
+   "temperature_c": 24.84,
+   "pesticides_kg_ha": 1.88,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Zambie": {
+   "pluie_mm": 1020.0,
+   "temperature_c": 20.9,
+   "pesticides_kg_ha": 0.45,
+   "cultures": [
+    "Maize",
+    "Soybean"
+   ]
+  },
+  "Zimbabwe": {
+   "pluie_mm": 657.0,
+   "temperature_c": 20.71,
+   "pesticides_kg_ha": 0.75,
+   "cultures": [
+    "Maize"
+   ]
+  },
+  "Équateur": {
+   "pluie_mm": 2274.0,
+   "temperature_c": 20.49,
+   "pesticides_kg_ha": 4.63,
+   "cultures": [
+    "Maize",
+    "Rice"
+   ]
+  },
+  "Érythrée": {
+   "pluie_mm": 383.0,
+   "temperature_c": 25.0,
+   "pesticides_kg_ha": 0.04,
+   "cultures": [
+    "Maize",
+    "Wheat"
+   ]
+  },
+  "États-Unis": {
+   "pluie_mm": 715.0,
+   "temperature_c": 15.61,
+   "pesticides_kg_ha": 2.54,
+   "cultures": [
+    "Maize",
+    "Soybean",
+    "Wheat"
+   ]
+  }
+ }
+}

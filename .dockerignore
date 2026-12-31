@@ -1,0 +1,5 @@
+# Seuls l'API et le modèle entrent dans l'image : ni données, ni secrets, ni notebooks
+*
+!api
+!modele
+**/__pycache__

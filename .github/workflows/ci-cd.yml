@@ -1,0 +1,153 @@
+# Pipeline CI/CD : à chaque modification du code, tout est vérifié, puis mis en production si tout a réussi.
+# Chaque étape attend la réussite de la précédente. Documentation : docs/ci_cd.md
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch: # lancement manuel, depuis l'onglet Actions
+
+permissions:
+  contents: read # par défaut, lecture seule ; chaque étape ne reçoit en plus que les droits nécessaires
+
+concurrency: # deux mises en production ne peuvent pas se chevaucher
+  group: ci-cd-${{ github.ref }}
+
+env:
+  PYTHON: "3.12"
+
+jobs:
+  tests:
+    name: 1. Tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON }}
+          cache: pip
+      - name: Installer l'environnement
+        run: pip install -r requirements.txt
+      - name: Vérifier la qualité du code
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Tests unitaires (API, préparation, modélisation, application)
+        run: pytest
+
+  modele:
+    name: 2. Entraînement et évaluation du modèle
+    needs: tests
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ env.PYTHON }}
+          cache: pip
+      - name: Installer l'environnement
+        run: pip install -r requirements.txt
+      - name: Préparer les données, entraîner, évaluer (échoue si un seuil de qualité n'est pas atteint)
+        run: python -m pipeline
+      - name: Afficher les mesures dans le résumé
+        run: |
+          echo "### Mesures sur des pays inconnus du modèle" >> "$GITHUB_STEP_SUMMARY"
+          jq -r '"| Mesure | Valeur |", "|---|---|", (.mesures_test | to_entries[] | "| \(.key) | \(.value) |")' modele/fiche_modele.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Conserver le modèle et le journal, même en cas d'échec
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: modele-et-journal
+          path: |
+            modele/
+            logs/
+
+  image:
+    name: 3. Image Docker de l'API
+    needs: modele
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write # publier l'image
+    steps:
+      - uses: actions/checkout@v7
+      - name: Construire l'image
+        run: docker build -f api/Dockerfile -t api-cultures .
+      - name: Démarrer l'image et vérifier ses réponses
+        run: |
+          docker run -d --name api -p 8000:8000 api-cultures
+          curl -sS --retry 30 --retry-delay 1 --retry-all-errors --fail http://localhost:8000/health
+          parcelle='{"pluie_mm": 867, "temperature_c": 11.4, "pesticides_kg_ha": 3.5, "fertilisation": true, "irrigation": false}'
+          curl -sS --fail -H "Content-Type: application/json" -d "$parcelle" http://localhost:8000/recommend > reponse.json
+          jq . reponse.json
+          # Quatre cultures, classées du meilleur rendement au plus faible, et un conseil
+          jq -e '(.classement | length == 4) and ([.classement[].rendement_t_ha] | . == (sort | reverse)) and (.conseil.culture != null)' reponse.json
+      - name: Journal du conteneur
+        if: failure()
+        run: docker logs api
+      - name: Publier l'image sur GitHub Container Registry
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          JETON: ${{ github.token }} # créé par GitHub pour ce seul lancement : aucun mot de passe dans le code
+        run: |
+          image="ghcr.io/${GITHUB_REPOSITORY,,}-api"
+          echo "$JETON" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          for version in "$GITHUB_SHA" latest; do
+            docker tag api-cultures "$image:$version"
+            docker push "$image:$version"
+          done
+          echo "Image publiée : \`$image:latest\`" >> "$GITHUB_STEP_SUMMARY"
+
+  production:
+    name: 4. Mise en production
+    needs: image
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write # écrire sur la branche production
+    steps:
+      - uses: actions/checkout@v7
+      # Render (API) et Streamlit Community Cloud (application) surveillent la branche production et se mettent à jour tout seuls
+      - name: Publier cette version vérifiée sur la branche production
+        run: |
+          # La version publiée garde l'auteur de la modification
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          # Tout le projet, sauf .github : GitHub peut refuser que ce jeton publie des fichiers de workflow
+          git rm -r --cached --quiet .github
+          contenu=$(git write-tree)
+          # À la suite de la version précédente, s'il y en a une
+          precedente=$(git fetch --quiet --depth=1 origin production 2>/dev/null && echo "-p FETCH_HEAD" || true)
+          version=$(git commit-tree "$contenu" $precedente -m "Version ${GITHUB_SHA::7}")
+          git push origin "$version:refs/heads/production"
+          echo "Version en production : \`${GITHUB_SHA::7}\`" >> "$GITHUB_STEP_SUMMARY"
+
+  alerte:
+    name: Alerte en cas d'échec
+    needs: [tests, modele, image, production]
+    if: failure() && github.event_name != 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write # ouvrir un ticket
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      ETAPES: ${{ toJSON(needs) }}
+    steps:
+      - name: Ouvrir un ticket, ou compléter celui déjà ouvert
+        run: |
+          titre="Échec du pipeline CI/CD"
+          etape=$(jq -r 'to_entries | map(select(.value.result == "failure").key) | join(", ")' <<< "$ETAPES")
+          message="Étape en échec : **$etape** (version ${GITHUB_SHA::7}). La production n'a pas été modifiée. Journal complet : $GITHUB_SERVER_URL/$GH_REPO/actions/runs/$GITHUB_RUN_ID"
+          ticket=$(gh issue list --state open --json number,title --jq "map(select(.title == \"$titre\"))[0].number // empty")
+          if [ -n "$ticket" ]; then
+            gh issue comment "$ticket" --body "$message"
+          else
+            gh issue create --title "$titre" --body "$message"
+          fi

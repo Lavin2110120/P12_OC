@@ -1,0 +1,13 @@
+# Hébergement gratuit de l'API sur Render, qui lit ce fichier et crée le service.
+# La branche « production » n'est mise à jour par le pipeline CI/CD que si toutes les vérifications ont réussi.
+services:
+  - type: web
+    name: api-cultures
+    runtime: docker
+    plan: free
+    region: frankfurt
+    branch: production
+    autoDeployTrigger: commit
+    dockerfilePath: ./api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
