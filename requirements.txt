@@ -1,0 +1,18 @@
+# Environnement complet du projet : notebook, pipeline, API, application et tests.
+# Le modèle est entraîné et servi avec les mêmes versions, car l'environnement de l'API est inclus ici.
+-r api/requirements.txt
+-r app/requirements.txt
+
+# Notebook et graphiques
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+ipykernel==7.4.0
+
+# Suivi des expériences
+mlflow==3.19.0
+
+# Tests et qualité du code
+pytest==9.2.0
+httpx2==2.18.4
+ruff==0.17.8

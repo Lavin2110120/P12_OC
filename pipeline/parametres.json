@@ -1,0 +1,17 @@
+{
+  "graine": 42,
+  "part_test": 0.2,
+  "hyperparametres": {
+    "n_estimators": 200,
+    "min_samples_leaf": 35,
+    "max_features": 1.0,
+    "max_depth": 14,
+    "bootstrap": true
+  },
+  "seuils_qualite": {
+    "r2_min": 0.4,
+    "gain_sur_reference_pct_min": 15,
+    "manque_a_gagner_pct_max": 10,
+    "hausse_rmse_pct_max": 5
+  }
+}

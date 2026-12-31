@@ -1,0 +1,38 @@
+# --- Environnement Python et caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# --- Secrets : à ne jamais publier
+.env*
+.streamlit/secrets.toml
+
+# --- Fichiers recréés par « python -m pipeline »
+/data/
+/logs/
+/mlruns/
+/mlartifacts/
+/mlflow.db*
+
+# --- Documents de travail, gardés en local
+# Énoncé et fiche d'autoévaluation
+/*.pdf
+/*.docx
+# Support de soutenance et source Word du rapport (le PDF, lui, est publié)
+/rapport/*.pptx
+/rapport/*.docx
+# Version d'origine du notebook et dossier à déposer sur la plateforme
+/notebooks/sauvegarde/
+/livrables/
+
+# --- Éditeurs, système et fichiers temporaires d'Office
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

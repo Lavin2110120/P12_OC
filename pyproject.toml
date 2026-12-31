@@ -1,0 +1,15 @@
+# Réglages des outils de qualité, utilisés en local et par le pipeline CI/CD
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]  # erreurs, code inutile, ordre des imports, pièges courants, syntaxe moderne
+ignore = ["E501"]  # la mise en page du code est assurée par « ruff format » ; seules des phrases dépassent
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:faulthandler"  # sous Windows, évite de fausses alertes au démarrage des calculs parallèles

@@ -1,0 +1,605 @@
+pays,culture,surface_ha
+Albania,Maize,54000.0
+Albania,Rice,0.0
+Albania,Soybean,305.0
+Albania,Wheat,74024.0
+Algeria,Maize,325.0
+Algeria,Rice,196.0
+Algeria,Soybean,0.0
+Algeria,Wheat,1789950.0
+Angola,Maize,1377712.0
+Angola,Rice,26212.0
+Angola,Soybean,20209.0
+Angola,Wheat,3827.0
+Antigua and Barbuda,Maize,43.0
+Antigua and Barbuda,Rice,0.0
+Antigua and Barbuda,Soybean,0.0
+Antigua and Barbuda,Wheat,0.0
+Argentina,Maize,3513030.0
+Argentina,Rice,226997.0
+Argentina,Soybean,18132559.0
+Argentina,Wheat,3754105.0
+Armenia,Maize,3016.0
+Armenia,Rice,0.0
+Armenia,Soybean,0.0
+Armenia,Wheat,89202.0
+Australia,Maize,66819.0
+Australia,Rice,63732.0
+Australia,Soybean,34037.0
+Australia,Wheat,13375512.0
+Austria,Maize,208026.0
+Austria,Rice,0.0
+Austria,Soybean,35395.0
+Austria,Wheat,304337.0
+Azerbaijan,Maize,33829.0
+Azerbaijan,Rice,1786.0
+Azerbaijan,Soybean,73.0
+Azerbaijan,Wheat,698990.0
+Bahamas,Maize,94.0
+Bahamas,Rice,0.0
+Bahamas,Soybean,0.0
+Bahamas,Wheat,0.0
+Bangladesh,Maize,175552.0
+Bangladesh,Rice,11426280.0
+Bangladesh,Soybean,40452.0
+Bangladesh,Wheat,383835.0
+Barbados,Maize,99.0
+Barbados,Rice,0.0
+Barbados,Soybean,0.0
+Barbados,Wheat,0.0
+Belarus,Maize,156400.0
+Belarus,Rice,0.0
+Belarus,Soybean,0.0
+Belarus,Wheat,641029.0
+Belgium,Maize,68779.0
+Belgium,Rice,0.0
+Belgium,Soybean,0.0
+Belgium,Wheat,206205.0
+Belize,Maize,20019.0
+Belize,Rice,4056.0
+Belize,Soybean,911.0
+Belize,Wheat,0.0
+Bhutan,Maize,26241.0
+Bhutan,Rice,22656.0
+Bhutan,Soybean,488.0
+Bhutan,Wheat,2446.0
+Bolivia,Maize,389066.0
+Bolivia,Rice,176623.0
+Bolivia,Soybean,1136442.0
+Bolivia,Wheat,172601.0
+Botswana,Maize,70168.0
+Botswana,Rice,0.0
+Botswana,Soybean,0.0
+Botswana,Wheat,0.0
+Brazil,Maize,13806126.0
+Brazil,Rice,2622765.0
+Brazil,Soybean,24385672.0
+Brazil,Wheat,2150168.0
+Brunei Darussalam,Maize,0.0
+Brunei Darussalam,Rice,1474.0
+Brunei Darussalam,Soybean,0.0
+Brunei Darussalam,Wheat,0.0
+Bulgaria,Maize,379253.0
+Bulgaria,Rice,10433.0
+Bulgaria,Soybean,462.0
+Bulgaria,Wheat,1203208.0
+Burkina Faso,Maize,767373.0
+Burkina Faso,Rice,127593.0
+Burkina Faso,Soybean,18582.0
+Burkina Faso,Wheat,0.0
+Burundi,Maize,119508.0
+Burundi,Rice,28000.0
+Burundi,Soybean,3529.0
+Burundi,Wheat,10929.0
+Cabo Verde,Maize,31528.0
+Cabo Verde,Rice,0.0
+Cabo Verde,Soybean,0.0
+Cabo Verde,Wheat,0.0
+Cameroon,Maize,859380.0
+Cameroon,Rice,122581.0
+Cameroon,Soybean,12758.0
+Cameroon,Wheat,647.0
+Canada,Maize,1312340.0
+Canada,Rice,0.0
+Canada,Soybean,1606360.0
+Canada,Wheat,9287060.0
+Central African Republic,Maize,114135.0
+Central African Republic,Rice,12847.0
+Central African Republic,Soybean,0.0
+Central African Republic,Wheat,0.0
+Chad,Maize,278912.0
+Chad,Rice,149514.0
+Chad,Soybean,0.0
+Chad,Wheat,2169.0
+Chile,Maize,130534.0
+Chile,Rice,23664.0
+Chile,Soybean,0.0
+Chile,Wheat,263044.0
+China,Maize,33714530.0
+China,Rice,30282804.0
+China,Soybean,7911128.0
+China,Wheat,24240580.0
+"China, Taiwan Province of",Maize,18889.0
+"China, Taiwan Province of",Rice,256727.0
+"China, Taiwan Province of",Soybean,168.0
+"China, Taiwan Province of",Wheat,1594.0
+Colombia,Maize,595901.0
+Colombia,Rice,506269.0
+Colombia,Soybean,31464.0
+Colombia,Wheat,8352.0
+Comoros,Maize,6370.0
+Comoros,Rice,195.0
+Comoros,Soybean,0.0
+Comoros,Wheat,0.0
+Congo,Maize,13002.0
+Congo,Rice,2123.0
+Congo,Soybean,0.0
+Congo,Wheat,0.0
+Costa Rica,Maize,8598.0
+Costa Rica,Rice,69004.0
+Costa Rica,Soybean,0.0
+Costa Rica,Wheat,0.0
+Croatia,Maize,297267.0
+Croatia,Rice,0.0
+Croatia,Soybean,52182.0
+Croatia,Wheat,178027.0
+Cyprus,Maize,0.0
+Cyprus,Rice,0.0
+Cyprus,Soybean,0.0
+Cyprus,Wheat,7931.0
+Czech Republic,Maize,109157.0
+Czech Republic,Rice,0.0
+Czech Republic,Soybean,7070.0
+Czech Republic,Wheat,834557.0
+Côte d'Ivoire,Maize,317557.0
+Côte d'Ivoire,Rice,520772.0
+Côte d'Ivoire,Soybean,483.0
+Côte d'Ivoire,Wheat,0.0
+Denmark,Maize,11450.0
+Denmark,Rice,0.0
+Denmark,Soybean,0.0
+Denmark,Wheat,686340.0
+Dominican Republic,Maize,24392.0
+Dominican Republic,Rice,171291.0
+Dominican Republic,Soybean,0.0
+Dominican Republic,Wheat,0.0
+Ecuador,Maize,474026.0
+Ecuador,Rice,377183.0
+Ecuador,Soybean,42400.0
+Ecuador,Wheat,9110.0
+Egypt,Maize,982323.0
+Egypt,Rice,569112.0
+Egypt,Soybean,9713.0
+Egypt,Wheat,1332562.0
+El Salvador,Maize,272456.0
+El Salvador,Rice,5144.0
+El Salvador,Soybean,2528.0
+El Salvador,Wheat,0.0
+Eritrea,Maize,20233.0
+Eritrea,Rice,0.0
+Eritrea,Soybean,0.0
+Eritrea,Wheat,25883.0
+Estonia,Maize,0.0
+Estonia,Rice,0.0
+Estonia,Soybean,0.0
+Estonia,Wheat,121985.0
+Ethiopia,Maize,2536161.0
+Ethiopia,Rice,46018.0
+Ethiopia,Soybean,20256.0
+Ethiopia,Wheat,1698021.0
+Fiji,Maize,260.0
+Fiji,Rice,2685.0
+Fiji,Soybean,0.0
+Fiji,Wheat,0.0
+Finland,Maize,0.0
+Finland,Rice,0.0
+Finland,Soybean,0.0
+Finland,Wheat,227120.0
+France,Maize,1695453.0
+France,Rice,22716.0
+France,Soybean,43324.0
+France,Wheat,5319829.0
+Gambia,Maize,37303.0
+Gambia,Rice,66230.0
+Gambia,Soybean,0.0
+Gambia,Wheat,0.0
+Germany,Maize,488405.0
+Germany,Rice,0.0
+Germany,Soybean,2200.0
+Germany,Wheat,3191367.0
+Ghana,Maize,1006964.0
+Ghana,Rice,189300.0
+Ghana,Soybean,88458.0
+Ghana,Wheat,0.0
+Greece,Maize,215528.0
+Greece,Rice,29577.0
+Greece,Soybean,342.0
+Greece,Wheat,710698.0
+Guatemala,Maize,838032.0
+Guatemala,Rice,10553.0
+Guatemala,Soybean,14200.0
+Guatemala,Wheat,713.0
+Guinea,Maize,427319.0
+Guinea,Rice,1425829.0
+Guinea,Soybean,0.0
+Guinea,Wheat,0.0
+Guinea-Bissau,Maize,10003.0
+Guinea-Bissau,Rice,106501.0
+Guinea-Bissau,Soybean,0.0
+Guinea-Bissau,Wheat,0.0
+Guyana,Maize,3171.0
+Guyana,Rice,140960.0
+Guyana,Soybean,0.0
+Guyana,Wheat,0.0
+Haiti,Maize,377476.0
+Haiti,Rice,59445.0
+Haiti,Soybean,0.0
+Haiti,Wheat,0.0
+Honduras,Maize,339706.0
+Honduras,Rice,10395.0
+Honduras,Soybean,609.0
+Honduras,Wheat,2097.0
+Hungary,Maize,1184007.0
+Hungary,Rice,2622.0
+Hungary,Soybean,38693.0
+Hungary,Wheat,1059228.0
+India,Maize,8571633.0
+India,Rice,43143480.0
+India,Soybean,10400385.0
+India,Wheat,28957680.0
+Indonesia,Maize,3987225.0
+Indonesia,Rice,11690000.0
+Indonesia,Soybean,624857.0
+Indonesia,Wheat,0.0
+Iran,Maize,262310.0
+Iran,Rice,552865.0
+Iran,Soybean,71545.0
+Iran,Wheat,6517071.0
+Iraq,Maize,140663.0
+Iraq,Rice,68785.0
+Iraq,Soybean,31.0
+Iraq,Wheat,1360838.0
+Ireland,Maize,0.0
+Ireland,Rice,0.0
+Ireland,Soybean,0.0
+Ireland,Wheat,83020.0
+Israel,Maize,3450.0
+Israel,Rice,0.0
+Israel,Soybean,0.0
+Israel,Wheat,64258.0
+Italy,Maize,944753.0
+Italy,Rice,236754.0
+Italy,Soybean,159459.0
+Italy,Wheat,1828241.0
+Jamaica,Maize,2178.0
+Jamaica,Rice,42.0
+Jamaica,Soybean,0.0
+Jamaica,Wheat,0.0
+Japan,Maize,65.0
+Japan,Rice,1623000.0
+Japan,Soybean,135940.0
+Japan,Wheat,209220.0
+Jordan,Maize,0.0
+Jordan,Rice,0.0
+Jordan,Soybean,0.0
+Jordan,Wheat,17710.0
+Kazakhstan,Maize,99926.0
+Kazakhstan,Rice,91339.0
+Kazakhstan,Soybean,74296.0
+Kazakhstan,Wheat,13293739.0
+Kenya,Maize,2061412.0
+Kenya,Rice,26205.0
+Kenya,Soybean,2052.0
+Kenya,Wheat,146950.0
+Kuwait,Maize,1011.0
+Kuwait,Rice,0.0
+Kuwait,Soybean,0.0
+Kuwait,Wheat,31.0
+Kyrgyzstan,Maize,82499.0
+Kyrgyzstan,Rice,6791.0
+Kyrgyzstan,Soybean,98.0
+Kyrgyzstan,Wheat,363859.0
+Laos,Maize,208259.0
+Laos,Rice,863176.0
+Laos,Soybean,8360.0
+Laos,Wheat,0.0
+Latvia,Maize,0.0
+Latvia,Rice,0.0
+Latvia,Soybean,0.0
+Latvia,Wheat,323100.0
+Lebanon,Maize,1108.0
+Lebanon,Rice,0.0
+Lebanon,Soybean,0.0
+Lebanon,Wheat,40549.0
+Lesotho,Maize,125235.0
+Lesotho,Rice,0.0
+Lesotho,Soybean,0.0
+Lesotho,Wheat,16681.0
+Libya,Maize,1387.0
+Libya,Rice,0.0
+Libya,Soybean,0.0
+Libya,Wheat,205454.0
+Lithuania,Maize,10460.0
+Lithuania,Rice,0.0
+Lithuania,Soybean,0.0
+Lithuania,Wheat,572620.0
+Luxembourg,Maize,297.0
+Luxembourg,Rice,0.0
+Luxembourg,Soybean,0.0
+Luxembourg,Wheat,13909.0
+Macedonia,Maize,31057.0
+Macedonia,Rice,4212.0
+Macedonia,Soybean,276.0
+Macedonia,Wheat,81057.0
+Madagascar,Maize,260672.0
+Madagascar,Rice,1208666.0
+Madagascar,Soybean,78.0
+Madagascar,Wheat,3555.0
+Malawi,Maize,1661480.0
+Malawi,Rice,62006.0
+Malawi,Soybean,90871.0
+Malawi,Wheat,1411.0
+Malaysia,Maize,0.0
+Malaysia,Rice,679310.0
+Malaysia,Soybean,0.0
+Malaysia,Wheat,0.0
+Maldives,Maize,25.0
+Maldives,Rice,0.0
+Maldives,Soybean,0.0
+Maldives,Wheat,0.0
+Mali,Maize,616763.0
+Mali,Rice,596060.0
+Mali,Soybean,3645.0
+Mali,Wheat,7145.0
+Malta,Maize,0.0
+Malta,Rice,0.0
+Malta,Soybean,0.0
+Malta,Wheat,2636.0
+Mauritania,Maize,21665.0
+Mauritania,Rice,29608.0
+Mauritania,Soybean,0.0
+Mauritania,Wheat,2142.0
+Mauritius,Maize,51.0
+Mauritius,Rice,147.0
+Mauritius,Soybean,0.0
+Mauritius,Wheat,0.0
+Mexico,Maize,6691943.0
+Mexico,Rice,38989.0
+Mexico,Soybean,134695.0
+Mexico,Wheat,676451.0
+Moldova,Maize,436189.0
+Moldova,Rice,0.0
+Moldova,Soybean,51239.0
+Moldova,Wheat,331602.0
+Montenegro,Maize,528.0
+Montenegro,Rice,0.0
+Montenegro,Soybean,0.0
+Montenegro,Wheat,458.0
+Morocco,Maize,188313.0
+Morocco,Rice,6378.0
+Morocco,Soybean,1000.0
+Morocco,Wheat,3052846.0
+Mozambique,Maize,1691452.0
+Mozambique,Rice,300990.0
+Mozambique,Soybean,0.0
+Mozambique,Wheat,14624.0
+Myanmar,Maize,404443.0
+Myanmar,Rice,7515740.0
+Myanmar,Soybean,161955.0
+Myanmar,Wheat,100281.0
+Namibia,Maize,30016.0
+Namibia,Rice,0.0
+Namibia,Soybean,0.0
+Namibia,Wheat,2295.0
+Nepal,Maize,875673.0
+Nepal,Rice,1483356.0
+Nepal,Soybean,26191.0
+Nepal,Wheat,742628.0
+Netherlands,Maize,16633.0
+Netherlands,Rice,0.0
+Netherlands,Soybean,0.0
+Netherlands,Wheat,152003.0
+New Caledonia,Maize,840.0
+New Caledonia,Rice,0.0
+New Caledonia,Soybean,0.0
+New Caledonia,Wheat,6.0
+New Zealand,Maize,19129.0
+New Zealand,Rice,0.0
+New Zealand,Soybean,0.0
+New Zealand,Wheat,53030.0
+Nicaragua,Maize,359186.0
+Nicaragua,Rice,89641.0
+Nicaragua,Soybean,2512.0
+Nicaragua,Wheat,0.0
+Niger,Maize,10376.0
+Niger,Rice,22453.0
+Niger,Soybean,0.0
+Niger,Wheat,2056.0
+Norway,Maize,0.0
+Norway,Rice,0.0
+Norway,Soybean,0.0
+Norway,Wheat,69879.0
+Oman,Maize,1761.0
+Oman,Rice,0.0
+Oman,Soybean,0.0
+Oman,Wheat,506.0
+Pakistan,Maize,1044940.0
+Pakistan,Rice,2583514.0
+Pakistan,Soybean,88.0
+Pakistan,Wheat,8877635.0
+Panama,Maize,53288.0
+Panama,Rice,96730.0
+Panama,Soybean,251.0
+Panama,Wheat,0.0
+Papua New Guinea,Maize,2176.0
+Papua New Guinea,Rice,407.0
+Papua New Guinea,Soybean,0.0
+Papua New Guinea,Wheat,0.0
+Paraguay,Maize,889346.0
+Paraguay,Rice,73216.0
+Paraguay,Soybean,2809305.0
+Paraguay,Wheat,560642.0
+Peru,Maize,500960.0
+Peru,Rice,387891.0
+Peru,Soybean,1566.0
+Peru,Wheat,152679.0
+Poland,Maize,419775.0
+Poland,Rice,0.0
+Poland,Soybean,274.0
+Poland,Wheat,2188838.0
+Portugal,Maize,99814.0
+Portugal,Rice,30075.0
+Portugal,Soybean,0.0
+Portugal,Wheat,56037.0
+Qatar,Maize,88.0
+Qatar,Rice,0.0
+Qatar,Soybean,0.0
+Qatar,Wheat,21.0
+Romania,Maize,2450515.0
+Romania,Rice,12261.0
+Romania,Soybean,65774.0
+Romania,Wheat,2065718.0
+Russia,Maize,1601877.0
+Russia,Rice,193228.0
+Russia,Soybean,1118622.0
+Russia,Wheat,23551500.0
+Rwanda,Maize,220245.0
+Rwanda,Rice,14854.0
+Rwanda,Soybean,50895.0
+Rwanda,Wheat,8856.0
+Saint Lucia,Maize,0.0
+Saint Lucia,Rice,0.0
+Saint Lucia,Soybean,0.0
+Saint Lucia,Wheat,0.0
+Saudi Arabia,Maize,18181.0
+Saudi Arabia,Rice,0.0
+Saudi Arabia,Soybean,0.0
+Saudi Arabia,Wheat,170998.0
+Senegal,Maize,142747.0
+Senegal,Rice,124410.0
+Senegal,Soybean,0.0
+Senegal,Wheat,0.0
+Slovakia,Maize,189347.0
+Slovakia,Rice,0.0
+Slovakia,Soybean,18807.0
+Slovakia,Wheat,367997.0
+Slovenia,Maize,39250.0
+Slovenia,Rice,0.0
+Slovenia,Soybean,140.0
+Slovenia,Wheat,32498.0
+South Africa,Maize,2604440.0
+South Africa,Rice,1161.0
+South Africa,Soybean,391140.0
+South Africa,Wheat,564360.0
+South Korea,Maize,15917.0
+South Korea,Rice,870433.0
+South Korea,Soybean,76082.0
+South Korea,Wheat,9500.0
+Spain,Maize,373187.0
+Spain,Rice,117734.0
+Spain,Soybean,739.0
+Spain,Wheat,2005730.0
+Sri Lanka,Maize,57175.0
+Sri Lanka,Rice,1069688.0
+Sri Lanka,Soybean,3612.0
+Sri Lanka,Wheat,0.0
+Sudan,Maize,30433.0
+Sudan,Rice,7564.0
+Sudan,Soybean,0.0
+Sudan,Wheat,226076.0
+Suriname,Maize,14.0
+Suriname,Rice,54926.0
+Suriname,Soybean,14.0
+Suriname,Wheat,0.0
+Sweden,Maize,0.0
+Sweden,Rice,0.0
+Sweden,Soybean,0.0
+Sweden,Wheat,376226.0
+Switzerland,Maize,16100.0
+Switzerland,Rice,0.0
+Switzerland,Soybean,1162.0
+Switzerland,Wheat,89741.0
+Syria,Maize,45807.0
+Syria,Rice,0.0
+Syria,Soybean,1024.0
+Syria,Wheat,1506883.0
+Tajikistan,Maize,13537.0
+Tajikistan,Rice,13504.0
+Tajikistan,Soybean,94.0
+Tajikistan,Wheat,326958.0
+Tanzania,Maize,3507656.0
+Tanzania,Rice,957776.0
+Tanzania,Soybean,4694.0
+Tanzania,Wheat,105812.0
+Thailand,Maize,1143059.0
+Thailand,Rice,11691361.0
+Thailand,Soybean,73380.0
+Thailand,Wheat,1217.0
+Timor-Leste,Maize,50263.0
+Timor-Leste,Rice,36198.0
+Timor-Leste,Soybean,890.0
+Timor-Leste,Wheat,0.0
+Togo,Maize,603696.0
+Togo,Rice,65258.0
+Togo,Soybean,11306.0
+Togo,Wheat,0.0
+Trinidad and Tobago,Maize,0.0
+Trinidad and Tobago,Rice,2239.0
+Trinidad and Tobago,Soybean,0.0
+Trinidad and Tobago,Wheat,0.0
+Tunisia,Maize,0.0
+Tunisia,Rice,0.0
+Tunisia,Soybean,0.0
+Tunisia,Wheat,682820.0
+Turkey,Maize,610402.0
+Turkey,Rice,105010.0
+Turkey,Soybean,27053.0
+Turkey,Wheat,7884956.0
+Turkmenistan,Maize,11409.0
+Turkmenistan,Rice,17520.0
+Turkmenistan,Soybean,0.0
+Turkmenistan,Wheat,860307.0
+Uganda,Maize,1046440.0
+Uganda,Rice,89600.0
+Uganda,Soybean,45580.0
+Uganda,Wheat,13000.0
+Ukraine,Maize,3495840.0
+Ukraine,Rice,26680.0
+Ukraine,Soybean,1106586.0
+Ukraine,Wheat,6378020.0
+United Kingdom,Maize,0.0
+United Kingdom,Rice,0.0
+United Kingdom,Soybean,0.0
+United Kingdom,Wheat,1857962.0
+United States,Maize,33964094.0
+United States,Rice,1172222.0
+United States,Soybean,30688048.0
+United States,Wheat,19220272.0
+Uruguay,Maize,102260.0
+Uruguay,Rice,174494.0
+Uruguay,Soybean,844480.0
+Uruguay,Wheat,494323.0
+Vanuatu,Maize,1457.0
+Vanuatu,Rice,0.0
+Vanuatu,Soybean,0.0
+Vanuatu,Wheat,0.0
+Venezuela,Maize,636158.0
+Venezuela,Rice,204807.0
+Venezuela,Soybean,29490.0
+Venezuela,Wheat,61.0
+Vietnam,Maize,1132654.0
+Vietnam,Rice,7649233.0
+Vietnam,Soybean,152599.0
+Vietnam,Wheat,0.0
+Yemen,Maize,46895.0
+Yemen,Rice,0.0
+Yemen,Soybean,0.0
+Yemen,Wheat,133264.0
+Zambia,Maize,1033364.0
+Zambia,Rice,28349.0
+Zambia,Soybean,77960.0
+Zambia,Wheat,35647.0
+Zimbabwe,Maize,1411039.0
+Zimbabwe,Rice,2102.0
+Zimbabwe,Soybean,49631.0
+Zimbabwe,Wheat,12451.0
